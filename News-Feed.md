@@ -1,4 +1,3 @@
-# Initial thoughts on Data Storage
 Lisa tasked me with creating a model for storing NYTimes news story headlines and associated metadata, so I figured I'd start brainstorming.
 
 ### Sources
